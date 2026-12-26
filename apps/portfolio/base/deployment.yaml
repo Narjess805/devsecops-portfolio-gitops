@@ -2,7 +2,6 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: frontend
-  namespace: devsecops
 spec:
   replicas: 1
   selector:
@@ -39,7 +38,6 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: api
-  namespace: devsecops
 spec:
   replicas: 1
   selector:
