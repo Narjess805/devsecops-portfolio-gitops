@@ -56,7 +56,7 @@ spec:
         seccompProfile: { type: RuntimeDefault }
       containers:
         - name: api
-          image: harbor.lab.local:8443/devsecops-portfolio/api:v1.0.0
+          image: harbor.lab.local:8443/devsecops-portfolio/api:v1.0.1
           ports:
             - containerPort: 3001
           securityContext:
